@@ -1,0 +1,21 @@
+# Data
+data/*.csv
+data/*.zip
+
+# Generated figures
+figures/*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
