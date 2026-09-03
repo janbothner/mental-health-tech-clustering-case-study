@@ -1,9 +1,6 @@
-# Data
+# Dataset - download separately from Kaggle
 data/*.csv
 data/*.zip
-
-# Generated figures
-figures/*.png
 
 # Python
 __pycache__/
@@ -14,7 +11,7 @@ venv/
 # Jupyter
 .ipynb_checkpoints/
 
-# OS/editor
+# OS / editor
 .DS_Store
 Thumbs.db
 .vscode/
